@@ -1,0 +1,126 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My portofolio</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="about.html">Tentang</a> | <a href="#keahlian">Keahlian</a> |
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="tentang">
+        <img src="images/foto.jpg" alt="Foto Profil" width="150" />
+        <h1>Nama Lengkap Lu</h1>
+        <h2>Fullstack Engineer Student</h2>
+        <p>Bio singkat tentang dirimu...</p>
+      </section>
+
+      <section id="keahlian">
+        <h2>Keahlian</h2>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </section>
+
+      <section id="kontak">
+        <h2>Kirim Pesan</h2>
+        <form>
+          <input type="text" placeholder="Nama" required /><br />
+          <input type="email" placeholder="Email" /><br />
+          <textarea rows="3" placeholder="Pesan..."></textarea><br />
+          <label for="cars">Pilih kota:</label>
+          <select id="cars" name="kota">
+            <option value="volvo">a</option>
+            <option value="saab">b</option>
+            <option value="fiat">c</option>
+            <option value="audi">d</option>
+          </select>
+          <br />
+          <h4>Jenis kelamin</h4>
+          <input type="radio" id="cowok" name="age" value="30" />
+          <label for="cowok">cowok</label>
+          <input type="radio" id="cewek" name="age" value="60" />
+          <label for="cewek">cewek</label>
+          <br />
+          <h4>Hobi</h4>
+          <input type="checkbox" id="vehicle1" name="vehicle1" value="Bike" />
+          <label for="vehicle1"> futsal</label><br />
+          <input type="checkbox" id="vehicle2" name="vehicle2" value="Car" />
+          <label for="vehicle2"> renang</label><br />
+          <input type="checkbox" id="vehicle3" name="vehicle3" value="Boat" />
+          <label for="vehicle3"> basket</label><br /><br />
+          <button type="submit">Kirim</button>
+          <input type="reset" value="Reset" />
+        </form>
+      </section>
+
+      <section id="tabel-jadwal">
+        <h2>Jadwal senggang</h2>
+        <table border="1px solid blak">
+          <thead>
+            <tr>
+              <th rowspan="2">Hari</th>
+              <th colspan="3">Waktu</th>
+            </tr>
+            <tr>
+              <th>pagi</th>
+              <th>siang</th>
+              <th>sore</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>snin</td>
+              <td>ada</td>
+              <td>ada</td>
+              <td>ada</td>
+            </tr>
+            <tr>
+              <td>selasa</td>
+              <td>$80</td>
+              <td>$80</td>
+              <td>$80</td>
+            </tr>
+            <tr>
+              <td>rabu</td>
+              <td>$80</td>
+              <td>$80</td>
+              <td>$80</td>
+            </tr>
+            <tr>
+              <td>kamis</td>
+              <td>$80</td>
+              <td>$80</td>
+              <td>$80</td>
+            </tr>
+            <tr>
+              <td>jumat</td>
+              <td>$80</td>
+              <td>$80</td>
+              <td>$80</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>sabtu</td>
+              <td colspan="3">libur</td>
+            </tr>
+            <tr>
+              <td>minggu</td>
+              <td colspan="3">libur</td>
+            </tr>
+          </tfoot>
+        </table>
+      </section>
+    </main>
+
+    <footer><p>&copy; 2024 Nama Kamu</p></footer>
+  </body>
+</html>
